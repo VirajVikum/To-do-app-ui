@@ -53,9 +53,9 @@ function App() {
   };
 
   return (
-    <div className="min-h-screen bg-gray-100 p-8 font-sans">
-      <div className="max-w-3xl mx-auto bg-white rounded-xl shadow-md p-6">
-        <h2 className="text-3xl font-bold text-gray-800 mb-6 border-b pb-2">My Notes</h2>
+    <div className="bg-gray-100 min-h-screen px-2 py-0 font-sans">
+      <div className="max-w-3xl mx-auto bg-white rounded-xl shadow-md px-1 py-0">
+        <h2 className="text-3xl font-bold text-gray-800 mb-6 mt-0 border-b pb-2">My Notes</h2>
 
         {/* Input Section */}
         <div className="flex gap-2 mb-8">
